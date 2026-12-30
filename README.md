@@ -1,6 +1,6 @@
 # NixOS Win7
 
-Prefer the classic desktop? See [NixOS Win98](https://github.com/bobberb/nixos-win98).
+[Win98](https://github.com/bobberb/nixos-win98) · [XP](https://github.com/bobberb/nixos-xp) · **Win7**
 
 A Windows 7-style desktop on NixOS, built around [AeroThemePlasma](https://github.com/aeroshell-desktop/aerothemeplasma). This is a separate Plasma 6 Wayland session with its own shell, not just a colour scheme. It includes the PlymouthVista boot animation in 7 style, matching SDDM greeter, Segoe UI, UAC-style authentication prompts and the Qt build of LibreOffice.
 
