@@ -32,6 +32,8 @@ Rebuild, reboot and select **AeroThemePlasma** at sign-in. Complete the first-lo
 
 ## Reproduce the screenshots
 
+The desktop gallery uses [Afterglow](afterglow.svg), an original Aero-inspired wallpaper. The module leaves your wallpaper alone.
+
 On x86-64 Linux with KVM available to the Nix builder:
 
 ```sh

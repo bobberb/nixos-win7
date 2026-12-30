@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200">
+  <defs>
+    <linearGradient id="sky" x2="0.24" y2="1">
+      <stop stop-color="#052d80"/><stop offset=".39" stop-color="#087bd6"/><stop offset=".71" stop-color="#049eea"/><stop offset="1" stop-color="#0043a2"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#f5ffff"/><stop offset=".12" stop-color="#9ffaff" stop-opacity=".95"/><stop offset=".46" stop-color="#21deff" stop-opacity=".6"/><stop offset="1" stop-color="#008fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silk" x2=".3" y2="1">
+      <stop stop-color="#e8ffff" stop-opacity=".42"/><stop offset=".62" stop-color="#72e9ff" stop-opacity=".04"/><stop offset="1" stop-color="#008dff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2=".7" y2="1">
+      <stop stop-color="#ffffa2"/><stop offset=".42" stop-color="#c0f342"/><stop offset="1" stop-color="#32a129"/>
+    </linearGradient>
+    <g id="sprout">
+      <path d="M0 0 Q20 -58 117 -50 Q72 17 0 0" fill="url(#leaf)"/>
+      <path d="M0 0 Q55 -35 117 -50 Q47 -13 0 0" fill="#fff" opacity=".48"/>
+    </g>
+    <g id="glint" fill="white"><path d="M-48 0 Q-2 -2 0 -40 Q2 -2 48 0 Q2 2 0 40 Q-2 2 -48 0"/><circle r="5"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1920V1200H0z"/>
+  <ellipse cx="650" cy="922" rx="1260" ry="820" fill="url(#haze)"/>
+  <ellipse cx="1640" cy="20" rx="970" ry="780" fill="url(#haze)" opacity=".43"/>
+  <path d="M640 930L70 0H510Z M640 930L790 0H1170Z M640 930L1770 0H1920V135Z" fill="url(#silk)" opacity=".32"/>
+  <path d="M-20 328 C440 1150 1550 580 1970 981 V1300H-20Z" fill="url(#silk)"/>
+  <path d="M-50 1110 C580 1080 1420 230 2030 502 V1300H-50Z" fill="url(#silk)" opacity=".6"/>
+  <path d="M-20 930 C820 1110 1340 210 2010 248 V1300H-20Z" fill="url(#silk)" opacity=".4"/>
+  <g fill="none" stroke="#e0ffff">
+    <path d="M-40 900 C796 1210 1350 290 1940 410" opacity=".74" stroke-width="3"/>
+    <path d="M-40 887 C790 1218 1340 314 1940 385" opacity=".5"/>
+    <path d="M-50 680 C515 1060 1040 720 1970 930" opacity=".65"/>
+    <path d="M-50 1180 C730 1030 1140 412 1960 520" opacity=".48"/>
+    <path d="M-50 1160 C720 1070 1240 370 1960 550" opacity=".56"/>
+    <path d="M740 899 Q1095 800 1360 535" stroke-width="3"/>
+  </g>
+  <use href="#sprout" transform="translate(1130 724) rotate(-70) scale(.65)"/>
+  <use href="#sprout" transform="translate(1186 686) rotate(25) scale(.82)"/>
+  <use href="#sprout" transform="translate(1256 630) rotate(-48) scale(.9)"/>
+  <use href="#sprout" transform="translate(1312 581) rotate(15) scale(.52)"/>
+  <use href="#sprout" transform="translate(1350 544) rotate(-14) scale(1.14)"/>
+  <use href="#glint" transform="translate(1100 742) scale(.68)"/>
+  <use href="#glint" transform="translate(1492 438) scale(.4)"/>
+  <use href="#glint" transform="translate(841 893) scale(.35)"/>
+  <g fill="white" opacity=".65">
+    <circle cx="1304" cy="489" r="4"/><circle cx="1337" cy="471" r="2"/><circle cx="1404" cy="573" r="3"/><circle cx="1185" cy="594" r="4"/><circle cx="1094" cy="664" r="2"/>
+  </g>
+</svg>

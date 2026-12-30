@@ -32,6 +32,7 @@
     desktop.wait_until_succeeds("pgrep -af '^/.*sddm-greeter.*themes/sddm-theme-mod'", timeout=90)
     desktop.wait_for_text("Password|Welcome|User name|demo|Switch User|Log on", timeout=180)
     desktop.fail("journalctl -b -u display-manager | grep -F 'Fallback to embedded theme'")
+    desktop.sleep(3)  # Let the sign-in animation finish.
     desktop.screenshot("login")
   '';
 }

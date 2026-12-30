@@ -5,6 +5,9 @@
   nodes.desktop = {pkgs, ...}: {
     imports = [self.nixosModules.default];
     virtualisation = { memorySize = 5120; cores = 4; };
+    environment.etc."afterglow.png".source = pkgs.runCommand "afterglow.png" {} ''
+      ${pkgs.librsvg}/bin/rsvg-convert ${./afterglow.svg} -o "$out"
+    '';
     programs.ydotool.enable = true;
     services.displayManager.autoLogin = { enable = true; user = "demo"; };
     users.users.demo = { isNormalUser = true; uid = 1000; };
@@ -38,6 +41,8 @@
 
     launch("plasma-apply-lookandfeel -a authui7")
     desktop.wait_until_succeeds("journalctl -b -t aeroshell | grep -i SevenStart", timeout=420)
+    desktop.succeed("runuser -u demo -- env XDG_RUNTIME_DIR=/run/user/1000 systemd-run --user --wait --collect /run/current-system/sw/bin/plasma-apply-wallpaperimage /etc/afterglow.png")
+    desktop.sleep(5)
     launch("dolphin")
     capture("files", "Documents|Downloads")
     desktop.send_key("alt-f4")
