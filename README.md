@@ -1,5 +1,7 @@
 # NixOS Win7
 
+Prefer the classic desktop? See [NixOS Win98](https://github.com/bobberb/nixos-win98).
+
 A Windows 7-style desktop on NixOS, built around [AeroThemePlasma](https://github.com/aeroshell-desktop/aerothemeplasma). This is a separate Plasma 6 Wayland session with its own shell, not just a colour scheme. It includes the PlymouthVista boot animation in 7 style, matching SDDM greeter, Segoe UI, UAC-style authentication prompts and the Qt build of LibreOffice.
 
 | Boot | Sign in |
@@ -45,6 +47,6 @@ The [boot VM](boot-gallery.nix) holds Plymouth on screen before starting SDDM. T
 
 ## Contributions and credits
 
-Preserve the default Aero appearance. For changes inspired by other projects, include the source, licence and comparable VM screenshots. Keep alternative styles optional. For the classic desktop, see [NixOS Win98](https://github.com/bobberb/nixos-win98).
+Preserve the default Aero appearance. For changes inspired by other projects, include the source, licence and comparable VM screenshots. Keep alternative styles optional.
 
 The desktop and artwork come from the AeroThemePlasma and AeroShell contributors, packaged by [nyakase and contributors](https://github.com/nyakase/aerothemeplasma-nix). Boot animation by [PlymouthVista](https://github.com/furkrn/PlymouthVista). This repository's Nix integration is [GPL-3.0](LICENSE); upstream software, fonts and artwork retain their respective licences.
